@@ -1,0 +1,1 @@
+Refer to [documentation here](https://github.walseth.me/FriendBot/)
